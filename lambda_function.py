@@ -37,7 +37,7 @@ def lambda_handler(event, context):
         "status": "HEALTHY" if is_healthy else "UNHEALTHY",
         "detail": detail,
         "latency_ms": latency_ms,
-        "action_taken": "NONE",
+        "action_taken": "NO_ACTION_NEEDED",
     }
 
     if not is_healthy:
