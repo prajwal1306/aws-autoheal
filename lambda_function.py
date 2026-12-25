@@ -34,7 +34,7 @@ def lambda_handler(event, context):
         "timestamp": timestamp,
         "instance_id": INSTANCE_ID,
         "target_url": TARGET_URL,
-        "status": "HEALTHY" if is_healthy else "UNHEALTHY",
+        "STATUS": "HEALTHY" if is_healthy else "UNHEALTHY",
         "detail": detail,
         "latency_ms": latency_ms,
         "action_taken": "NO_ACTION_NEEDED",
