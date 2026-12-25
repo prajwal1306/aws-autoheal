@@ -121,3 +121,19 @@ aws-autoheal/
 ## Cost & Free Tier Notes
 
 Designed to run within **AWS Free Tier** limits (`t2.micro`/`t3.micro` EC2 + serverless Lambda, API Gateway, SNS, S3, and 1 active CodePipeline). Stop the EC2 instance and disable the EventBridge rule when not actively demoing to conserve Free Tier usage.
+
+## Proof of Execution
+
+### 1. Zero-Trust EC2 Security Group (Port 80 Only, No SSH)
+![Zero-Trust Security Group](screenshots/01-security-group.png)
+
+### 2. Live API Gateway Health Check (Healthy vs. Outage Remediation)
+![API Healthy](screenshots/02-api-healthy.png)
+![API Unhealthy](screenshots/03-api-unhealthy.png)
+
+### 3. Automated Remediation via Systems Manager & SNS Alert
+![SSM Run Command](screenshots/04-ssm-history.png)
+![SNS Email Alert](screenshots/05-sns-email.png)
+
+### 4. Automated CI/CD Pipeline (GitHub → AWS Lambda)
+![CodePipeline](screenshots/06-codepipeline.png)
